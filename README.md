@@ -46,11 +46,9 @@ Final-year **Software Engineering** student at ETSII (University of Seville) wit
 
 ### 📂 My Repositories
 
-<p align="left">
-  <a href="https://github.com/FXV6624/ExoScope">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=FXV6624&repo=ExoScope&theme=tokyonight&hide_border=true" alt="Exoplanet Data Engineering Platform" />
-  </a>
-</p>
+| Repository | Description | Tech Stack |
+| :--- | :--- | :--- |
+| **[ExoScope](https://github.com/FXV6624/ExoScope)** | Full-stack Exoplanet Data Engineering Platform with REST API, caching, CSV/Parquet exports, and monitoring. | `FastAPI` `React` `TypeScript` `PostgreSQL` `Redis` `Docker` |
 
 👉 [View all my repositories on GitHub](https://github.com/FXV6624?tab=repositories)
 
@@ -62,10 +60,3 @@ Final-year **Software Engineering** student at ETSII (University of Seville) wit
 - **High School Diploma (Bachillerato)** · Colegio San Alberto Magno, Dos Hermanas *(2021 – 2022)*
 
 ---
-
-### 📊 GitHub Activity
-
-<p align="left">
-  <img src="https://github-readme-stats.vercel.app/api?username=FXV6624&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=FXV6624&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" height="165" />
-</p>

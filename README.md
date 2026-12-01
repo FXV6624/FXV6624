@@ -59,7 +59,7 @@ Final-year **Software Engineering** student at ETSII (University of Seville) wit
 
 ### 🎓 Education
 
-- **B.Sc. in Computer Engineering – Software Engineering** · ETSII, University of Seville *(2022 – Present)*
-- **High School Diploma (Bachillerato)** · Colegio San Alberto Magno, Dos Hermanas *(2021 – 2022)*
+- **B.Sc. in Computer Engineering – Software Engineering** · ETSII, University of Seville *(2023 – Present)*
+- **High School Diploma (Bachillerato)** · Colegio San Alberto Magno, Dos Hermanas *(2022 – 2023)*
 
 ---
